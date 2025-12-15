@@ -31,7 +31,7 @@
             border: 1px solid #ffffff;
             border-radius: 50px;
             padding: 25px 40px;
-            display: inline-block; /* დავაბრუნეთ inline-block-ზე */
+            display: inline-block;
             transition: background-color 0.3s ease, transform 0.2s;
             max-width: 90%;
             cursor: pointer;
@@ -45,17 +45,16 @@
 
         .text-content {
             display: flex;
-            flex-direction: column; /* ტექსტები ერთმანეთის ქვემოთ */
+            flex-direction: column;
             line-height: 1.2;
             text-transform: uppercase;
             text-align: left;
         }
 
-        /* ახალი კლასი: ქვედა ხაზის გასასწორებლად */
         .bottom-row {
             display: flex;
-            align-items: center; /* ისარი და ტექსტი ერთ ხაზზე */
-            gap: 15px; /* დაშორება სიტყვასა და ისარს შორის */
+            align-items: center;
+            gap: 15px;
         }
 
         .text-regular {
@@ -74,10 +73,9 @@
             width: 30px;
             height: 30px;
             transition: transform 0.3s ease;
-            margin-top: 4px; /* ვიზუალურად რომ ზუსტად ცენტრში იყოს ტექსტთან */
+            margin-top: 4px;
         }
 
-        /* მაუსის მიტანისას ისარი მოძრაობს */
         .catalogue-btn:hover .arrow-icon {
             transform: translateX(10px);
         }
@@ -106,7 +104,7 @@
 </head>
 <body>
 
-    <a href="https://futurium.ge/" class="catalogue-btn">
+    <a href="https://futurium.ge/" class="catalogue-btn" rel="noreferrer">
         <div class="text-content">
             <span class="text-regular">Browse our kitchen</span>
             
